@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables — NEVER commit this!
+server/.env
+.env
+
+# Uploads folder
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Build files
+client/dist/
+
+# Misc
+.DS_Store
+*.log
